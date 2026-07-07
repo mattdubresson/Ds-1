@@ -1,0 +1,147 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2cm}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\pagestyle{fancy}
+
+% Nettoyer les styles par défaut
+\fancyhf{}
+
+% En-têtes
+\fancyhead[L]{DS de Mathématiques pour Clément} % à gauche
+\fancyhead[R]{Matteo Dubresson} % à droite
+
+% Pieds de page
+\fancyfoot[C]{\thepage} % numéro de page centré
+
+%Titre et généralités
+\title{DS de Mathématiques \\ pour Clément Bée}
+\date{30/08/2025}
+\author{}
+
+%Espace entre les subsections
+\titlespacing*{\subsection}{0pt}{5ex plus 0.5ex minus 0.2ex}{1.5ex plus 0.2ex}
+
+
+
+\begin{document}
+
+\maketitle
+
+\noindent\textbf{Durée :} 1h30 \hfill \textbf{Calculatrice interdite}
+
+\vspace{0.6cm}
+
+\noindent\textbf{Consignes générales :} 
+\vspace{0.5cm} \\
+Ce test évalue les capacités et les connaissances en mathématiques. 
+La présentation, la lisibilité, l’orthographe et la clarté des raisonnements seront prises en compte. 
+Encadre tes résultats et JUSTIFIE tes calculs. Sauf si non demandé, tout calcul non justifié ne sera pas pris en compte. 
+
+\vspace{0.6cm}\\
+
+
+\subsection*{Exercice 1:}
+Donner les resultats sans justification
+\begin{enumerate}[label=\arabic*.]
+  \item Périodicité et symétrie : $\cos(\pi + x)=$, $\sin(2\pi + x)=$, $\cos\left(\tfrac{\pi}{2}+x\right)=$, $\sin\left(\tfrac{\pi}{2}-x\right)=$
+  \item Parité : $\cos(-x)=$, $\sin(-x)=$
+  \item Addition/soustraction : $\cos(a+b)=$, $\sin(a-b)=$
+  \item Duplication : $\cos(2x)=$, $\sin(2x)=$
+  \item Produits et somme : \\
+    $\cos(a)\cos(b)=$, $\sin(a)\cos(b)=$, $\cos(p)+\cos(q)=$, $\sin(p)+\sin(q)=$
+\end{enumerate}
+
+\subsection*{Exercice 2:}
+\begin{enumerate}[label=\arabic*.]
+    \item Définir $f'(a)$ pour $f : I \to \mathbb{R}$ dérivable en $a$
+    \item Donner l'équation de la tangente en $a$. Faire un schéma de la situation
+    \item Donner les graphes, les domaines de définitions et calculer les dérivées des fonctions suivantes : 
+      \begin{enumerate}[label=\alph*), left = 5cm, itemsep=0.4cm]
+        \item $x^n,\  n \in \mathbb{N}$
+        \item $\sqrt{x}$
+        \item $ln(x)$
+        \item $cos(x)$
+        \item $(1-x^2)^2 + \frac{x^2}{Q^2}, \ Q \in \mathbb{R*}$
+        \item $sin^2(x)$
+      \end{enumerate}
+\end{enumerate}
+
+\subsection*{Exercice 3:}
+On considère l'équation : 
+\[
+x=\sqrt{4+2\sqrt{3}}-\sqrt{4-2\sqrt{3}}
+\]
+\begin{enumerate}[label=\arabic*.]
+    \item Est ce que $x$ existe ? 
+    \item calculer $x^2$ et en déduire $x$
+\end{enumerate}
+
+\subsection*{Exercice 4:}
+Un professeur se trouve en possession de 5 clefs de salle. Il se tient devant une porte et sait que 2 des 5 clefs n'ouvrent pas la porte parce qu'elles sont défectueuses, mais les autres le peuvent. Il cherche donc à les tester une à une, en les choisisant au hasard et sans remise. On appelle clef numéro $x$ la clef utilisée au $x$-ième essai. 
+\begin{enumerate}
+    \item On appelle $D_1$ l'évènement "La clef numéro 1 n'ouvre pas la porte". Calculer sa probabilité. 
+    \item On appelle $D_2$ l'évènement "La clef numéro 2 n'ouvre pas la porte". Calculer la probabilité de $D_2$ sachant celle de $D_1$. 
+    \item Quelle est la probabilité de l'évènement "Les clefs 1 et 2 ouvrent la porte, et 3 ne l'ouvre pas" ? 
+    \item Pour $1\le i<j\le5$ on note $(i;j)$ l'évènement "Les clefs qui n'ouvrent pas la porte sont $i$ et $j$, et $P(i;j)$ la probabilité de cet évènement. 
+    \begin{enumerate}
+        \item Calculer $P(2;4)$
+        \item Calculer $P(4;5)$
+    \end{enumerate}
+    
+\end{enumerate}
+
+\subsection*{Exercice 5 : }
+Soit $ABCD$ un carré de côté $a$ et $I,J$ les milieu respectifs des segments $[AD]$ et $[CD]$, représenté en figure 1. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Figure_1_ds_rentree_clement.png}
+    \caption{}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{enumerate}
+    \item Montrer que 
+\end{enumerate}
+    \[ \overrightarrow{BI} \cdot \overrightarrow{BJ} = \frac{5}{4}a^2cos(\alpha)
+    \]
+\begin{enumerate}
+    \item Exprimer $\overrightarrow{BI}$ et $\overrightarrow{BJ}$ en fonction de $\overrightarrow{AB}$ et $\overrightarrow{AD}$
+    \item En déduire une autre manière de calculer $\overrightarrow{BI} \cdot \overrightarrow{BJ}$ puis déterminer $\alpha$ au degré près. 
+\end{enumerate}
+
+\subsection*{Exercice 6:}
+Soit la fonction définie par 
+\[f(x)=exp(\frac{1}{ln(x)})\]
+\begin{enumerate}
+    \item Déterminer l'ensemble de définition $D$ de $f$. 
+    \item Calculer la limite de $f$ en $0$ et en $+\infty$, ainsi que les limites à droite et à gauche de $f$ en $1$. 
+    \item Calculer $f'(x)$
+    \item Dresser le trableau de variations de $f$, limites comprises. 
+\end{enumerate}
+
+\subsection*{Exercice 7 :}
+La suite $(u_n)$ est définie sur $\mathbb{N*}$ par : 
+\[u_n=\sqrt{n+1}-\sqrt{n}\]
+\begin{enumerate}
+    \item Démontrer que $\forall n \in \mathbb{N*}$ : 
+\end{enumerate}
+    \[ \frac{1}{2\sqrt{n+1}} \le u_n \le \frac{1}{2\sqrt{n}}\]
+\begin{enumerate}
+    \item Quelle est la limite de $(u_n)$ ? 
+\end{enumerate}
+\vspace{4.5cm}
+\begin{center}
+Fin du sujet 
+\end{center}
+
+\end{document}
